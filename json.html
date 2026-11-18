@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+           
+            background-color:antiquewhite;
+            text-align:center;
+            padding:30px;
+        }
+        h1{
+            color:black;
+        }
+        button{
+            background-color:red;
+            color:white;
+            border:none;
+            border-radius:15px;
+            padding:10px;
+            font-size:20px;
+            cursor:pointer;
+            width:120px;
+            height: 50px;
+
+        }
+        div{
+            border:2px solid black;
+            border-radius:10px;
+            padding:15px;
+            width:280px;
+            margin:20px;
+            text-align:left;
+
+        }
+    </style>
+</head>
+<body>
+    <h1>My delivery tracker</h1>
+    <button onclick="saveorder()">Save order</button>
+    <button onclick="startorder()">start order</button>
+    <div id="jsontext">JSON text:</div>
+    <div id="loaditem">Load item:</div>
+    <div id="loadprice">Load price:</div>
+    <div id="status">status:</div>
+    <div id="result">result:</div>
+
+    <script>
+        order={
+            item:"pizza",
+            price:100,
+            quantity:1,
+            shop:"dominos",
+        }
+        function saveorder(){
+            jsontext=JSON.stringify(order);
+            loadedorder=JSON.parse(jsontext);
+            document.getElementById("jsontext").innerHTML=jsontext;
+            document.getElementById("loaditem").innerHTML=loadedorder.item;
+            document.getElementById("loadprice").innerHTML=loadedorder.price;
+            document.getElementById("status").innerHTML=loadedorder.quantity;
+            document.getElementById("result").innerHTML=loadedorder.shop;
+
+        }
+        function delay(ms){
+            return new Promise(function(resolve) {
+                setTimeout(resolve, ms);
+            });
+        }
+        async function startorder(){
+            document.getElementById("result").innerHTML="";
+            document.getElementById("status").innerHTML="order started";
+            setTimeout(function(){
+                document.getElementById("status").innerHTML="order in progress";
+            },2000);
+            await delay(3000)
+            document.getElementById("status").innerHTML="out for delivery";
+            await delay(2000)
+            document.getElementById("result").innerHTML="order delivered";}
+
+            
+
+        
+    </script>
+</body>
+</html>
