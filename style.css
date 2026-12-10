@@ -1,0 +1,126 @@
+
+ body{ 
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    background-image:url(https://media.istockphoto.com/id/2305100892/photo/online-banking-icon-money-saving-bank-online-payment-credit-card-e-wallet-e-commerce.jpg?s=2048x2048&w=is&k=20&c=oUc-PGk4kV_A3NA_WewWa2HW0LReUN5Yblj97_jbfvY=)
+}
+ #bank{ 
+    width:400px;
+    height:600px;
+    background-color:rgb(238, 236, 214);
+    margin:auto;
+    padding:5px;
+    margin-top:20px;
+    border-radius:20px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+
+}
+ #bank-heading{ 
+    text-align:center;
+    font-size:30px;
+    color:rgb(145, 57, 57);
+
+}
+#balance-box{ 
+    width:300px;
+    height:100px;
+    text-align:center;
+    border:2px solid rgb(145, 57, 57);
+    align-items:center;
+    justify-content:center;
+    border-radius:10px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    margin:auto;
+    margin-bottom:20px;
+}
+ #balance-label{ 
+    font-size:20px;
+    color:rgb(145, 57, 57);
+    font-weight:bold;
+}
+ #balance-amount{ 
+    font-size:20px;
+    font-weight:bold;
+   
+    
+}
+ #entry-box{ 
+    width:300px;
+    height:100px;
+    margin:auto;
+
+   
+}
+#label-amount{ 
+    font-size:20px;
+    color:rgb(145, 57, 57);
+    font-weight:bold;
+    margin-bottom:20px;
+}
+ #amount{ 
+    width:200px;
+    height:30px;
+    border-radius:5px;
+    border:1px solid rgb(145, 57, 57);
+    margin-bottom:20px;
+
+}
+#amount::placeholder{
+    color:rgb(145, 57, 57);
+    font-size:15px;
+    font-weight:bold;
+}
+ #button-box{
+    margin:auto;
+    width:300px;
+    height:100px;
+    
+} 
+ #deposit-btn{ 
+    font-size:15px;
+   width:100px;
+   height:30px;
+   border-radius:5px;
+   border:1px solid rgb(145, 57, 57);
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    color:white;
+    background-color:rgb(145, 57, 57);
+    font-weight:bold;
+    margin-top:5px;
+
+
+}
+ #withdraw-btn{ 
+    font-size:15px;
+   width:100px;
+   height:30px;
+   border-radius:5px;
+   border:1px solid rgb(145, 57, 57);
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    color:white;
+    background-color:rgb(145, 57, 57);
+    font-weight:bold;
+    margin-top:5px;
+}
+ #deposit-btn:hover{ 
+    scale:1.1;
+    transition:1s;
+
+
+}
+ #withdraw-btn:hover{ 
+    scale:1.1;
+    transition:1s;
+    
+
+}
+#note{ 
+    text-align:center;
+    font-size:15px;
+    color:rgb(145, 57, 57);
+    font-weight:bold;
+    font-size:20px;
+
+}
